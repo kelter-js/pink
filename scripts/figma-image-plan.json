@@ -1,0 +1,745 @@
+{
+  "generatedAt": "2026-12-01",
+  "jobs": [
+    {
+      "action": "render",
+      "name": "map-desktop",
+      "format": "png",
+      "nodeId": "1226:2",
+      "source": "5bbda510debfd50d560efd4220821d993cd2a694",
+      "scale": 2,
+      "width": 2400,
+      "height": 1004,
+      "box": {
+        "w": 1200,
+        "h": 502
+      },
+      "fit": "stretch",
+      "slots": [
+        "Index/desktop 1200x502 STRETCH"
+      ],
+      "reason": "рендер ноды 1226:2 при 2× (native 2.00×)"
+    },
+    {
+      "action": "render",
+      "name": "map-tablet",
+      "format": "png",
+      "nodeId": "1226:193",
+      "source": "5bbda510debfd50d560efd4220821d993cd2a694",
+      "scale": 2,
+      "width": 1320,
+      "height": 748,
+      "box": {
+        "w": 660,
+        "h": 374
+      },
+      "fit": "stretch",
+      "slots": [
+        "Index/tablet 660x374 STRETCH"
+      ],
+      "reason": "рендер ноды 1226:193 при 2× (native 2.68×)"
+    },
+    {
+      "action": "render",
+      "name": "map-mobile",
+      "format": "png",
+      "nodeId": "1:326",
+      "source": "5bbda510debfd50d560efd4220821d993cd2a694",
+      "scale": 2,
+      "width": 640,
+      "height": 400,
+      "box": {
+        "w": 320,
+        "h": 200
+      },
+      "fit": "stretch",
+      "slots": [
+        "Index/mobile 320x200 STRETCH"
+      ],
+      "reason": "рендер ноды 1:326 при 2× (native 5.01×)"
+    },
+    {
+      "action": "keep",
+      "name": "iphone-frame",
+      "format": "png",
+      "source": "0705656be850f06d00e1b8773859315f7d36659e",
+      "width": 762,
+      "height": 1552,
+      "box": {
+        "w": 186,
+        "h": 382
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 186x382 FILL",
+        "Index/desktop 186x382 FILL",
+        "Index/desktop 186x382 FILL",
+        "Index/tablet 268x547 FILL",
+        "Index/mobile 157x320 FILL"
+      ],
+      "reason": "пропорции совпадают (Δ0.8%), исходник ≥2×"
+    },
+    {
+      "action": "keep",
+      "name": "screen-3",
+      "format": "png",
+      "source": "2157ced1f1af5af066667e20eb9d9152ec60ba1f",
+      "width": 640,
+      "height": 1136,
+      "box": {
+        "w": 165,
+        "h": 294
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 165x294 FILL",
+        "Index/tablet 237x421 FILL",
+        "Index/mobile 136x245 FILL"
+      ],
+      "reason": "пропорции совпадают (Δ1.4%), исходник ≥2×"
+    },
+    {
+      "action": "keep",
+      "name": "screen-2",
+      "format": "png",
+      "source": "dd1eac4559239081bdc22f5716523adf531f0c63",
+      "width": 640,
+      "height": 1136,
+      "box": {
+        "w": 165,
+        "h": 294
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 165x294 FILL",
+        "Index/tablet 237x421 FILL",
+        "Index/mobile 136x245 FILL"
+      ],
+      "reason": "пропорции совпадают (Δ1.4%), исходник ≥2×"
+    },
+    {
+      "action": "keep",
+      "name": "screen-1",
+      "format": "png",
+      "source": "a1b88b5ad27e0481c9a6114fd3d980afa39455e1",
+      "width": 640,
+      "height": 1136,
+      "box": {
+        "w": 165,
+        "h": 294
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 165x294 FILL",
+        "Index/tablet 237x421 FILL",
+        "Index/mobile 136x245 FILL"
+      ],
+      "reason": "пропорции совпадают (Δ1.4%), исходник ≥2×"
+    },
+    {
+      "action": "copy",
+      "name": "back-desktop",
+      "format": "jpg",
+      "source": "b8db5d9ae1dc26a6609a1a9abc09de39a7c865d9",
+      "width": 2560,
+      "height": 853,
+      "box": {
+        "w": 2560,
+        "h": 853
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 2560x853 FILL"
+      ],
+      "reason": "исходник ровно по слоту, копия без перекодирования"
+    },
+    {
+      "action": "keep",
+      "name": "screen-intro",
+      "format": "jpg",
+      "source": "cce77cbf1e4e48095648e90037e9f59a11ecf66e",
+      "width": 640,
+      "height": 1136,
+      "box": {
+        "w": 230,
+        "h": 408
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 230x408 FILL",
+        "Index/tablet 195x346 FILL",
+        "Index/mobile 111x197 FILL"
+      ],
+      "reason": "пропорции совпадают (Δ0.0%), исходник ≥2×"
+    },
+    {
+      "action": "copy",
+      "name": "phone-desktop",
+      "format": "png",
+      "source": "fb9d5a5fd01bc13d206fa2512c673b6c53078fbc",
+      "width": 1050,
+      "height": 645,
+      "box": {
+        "w": 1050,
+        "h": 645
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/desktop 1050x645 FILL"
+      ],
+      "reason": "исходник ровно по слоту, копия без перекодирования"
+    },
+    {
+      "action": "render",
+      "name": "phone-tablet",
+      "format": "png",
+      "nodeId": "1226:250",
+      "source": "fb9d5a5fd01bc13d206fa2512c673b6c53078fbc",
+      "scale": 1.18,
+      "width": 779,
+      "height": 643,
+      "box": {
+        "w": 660,
+        "h": 545
+      },
+      "fit": "stretch",
+      "slots": [
+        "Index/tablet 660x545 STRETCH"
+      ],
+      "reason": "рендер ноды 1226:250 при 1.18× (native 1.18×)"
+    },
+    {
+      "action": "render",
+      "name": "phone-mobile",
+      "format": "png",
+      "nodeId": "1:342",
+      "source": "fb9d5a5fd01bc13d206fa2512c673b6c53078fbc",
+      "scale": 2,
+      "width": 640,
+      "height": 572,
+      "box": {
+        "w": 320,
+        "h": 286
+      },
+      "fit": "stretch",
+      "slots": [
+        "Index/mobile 320x286 STRETCH"
+      ],
+      "reason": "рендер ноды 1:342 при 2× (native 2.26×)"
+    },
+    {
+      "action": "keep",
+      "name": "back-tablet",
+      "format": "jpg",
+      "source": "b612436c316afbd8805f716b4dcaa794d5fc79dc",
+      "width": 2400,
+      "height": 1458,
+      "box": {
+        "w": 1200,
+        "h": 729
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/tablet 1200x729 FILL"
+      ],
+      "reason": "один слот, кроп не нужен"
+    },
+    {
+      "action": "keep",
+      "name": "back-mobile",
+      "format": "jpg",
+      "source": "df19bbbf0c22a7dbcf962396b805fee9b68414db",
+      "width": 640,
+      "height": 924,
+      "box": {
+        "w": 320,
+        "h": 462
+      },
+      "fit": "cover",
+      "slots": [
+        "Index/mobile 320x462 FILL",
+        "Form/mobile 320x462 FILL",
+        "Catalog/mobile 320x462 FILL"
+      ],
+      "reason": "один слот, кроп не нужен"
+    },
+    {
+      "action": "copy",
+      "name": "back-desktop-form",
+      "format": "jpg",
+      "source": "047a8e3f67d6003d51a91f4af3c0e98f6e30b9c6",
+      "width": 2560,
+      "height": 853,
+      "box": {
+        "w": 2560,
+        "h": 853
+      },
+      "fit": "cover",
+      "slots": [
+        "Form/desktop 2560x853 FILL",
+        "Catalog/desktop 2560x853 FILL"
+      ],
+      "reason": "исходник ровно по слоту, копия без перекодирования"
+    },
+    {
+      "action": "render",
+      "name": "back-tablet-form",
+      "format": "jpg",
+      "nodeId": "1226:719",
+      "source": "da3bddf169c249ca7b5a591ccbc1b33a669aaacd",
+      "scale": 2,
+      "width": 1320,
+      "height": 1458,
+      "box": {
+        "w": 660,
+        "h": 729
+      },
+      "fit": "stretch",
+      "slots": [
+        "Form/tablet 660x729 STRETCH",
+        "Catalog/tablet 660x729 STRETCH"
+      ],
+      "reason": "рендер ноды 1226:719 при 2× (native 2.00×)"
+    },
+    {
+      "action": "copy",
+      "name": "photo-7",
+      "format": "jpg",
+      "source": "9671062ab64561912487f4321e68bede2ca3a379",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL",
+        "Catalog/tablet 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота (desktop+tablet)"
+    },
+    {
+      "action": "render",
+      "name": "photo-7-mobile",
+      "format": "jpg",
+      "nodeId": "1:747",
+      "source": "9671062ab64561912487f4321e68bede2ca3a379",
+      "scale": 2,
+      "width": 560,
+      "height": 748,
+      "box": {
+        "w": 280,
+        "h": 374
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x374 FILL"
+      ],
+      "reason": "мобильный слот отличается по пропорциям, кроп из исходника"
+    },
+    {
+      "action": "copy",
+      "name": "photo-6-desktop",
+      "format": "jpg",
+      "source": "97437c230028612760575a735c91472d7be9e568",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота"
+    },
+    {
+      "action": "render",
+      "name": "photo-6-tablet",
+      "format": "jpg",
+      "nodeId": "1226:977",
+      "source": "97437c230028612760575a735c91472d7be9e568",
+      "scale": 2,
+      "width": 600,
+      "height": 600,
+      "box": {
+        "w": 300,
+        "h": 300
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/tablet 300x300 FILL"
+      ],
+      "reason": "рендер ноды 1226:977 при 2× (native 2.00×)"
+    },
+    {
+      "action": "render",
+      "name": "photo-6-mobile",
+      "format": "jpg",
+      "nodeId": "1:750",
+      "source": "97437c230028612760575a735c91472d7be9e568",
+      "scale": 2,
+      "width": 560,
+      "height": 360,
+      "box": {
+        "w": 280,
+        "h": 180
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x180 FILL"
+      ],
+      "reason": "рендер ноды 1:750 при 2× (native 2.14×)"
+    },
+    {
+      "action": "copy",
+      "name": "photo-5-desktop",
+      "format": "jpg",
+      "source": "7fb165ae79c69583e60257176ee86bdec00cfc1e",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота"
+    },
+    {
+      "action": "render",
+      "name": "photo-5-tablet",
+      "format": "jpg",
+      "nodeId": "1226:984",
+      "source": "7fb165ae79c69583e60257176ee86bdec00cfc1e",
+      "scale": 2,
+      "width": 600,
+      "height": 600,
+      "box": {
+        "w": 300,
+        "h": 300
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/tablet 300x300 FILL"
+      ],
+      "reason": "рендер ноды 1226:984 при 2× (native 2.00×)"
+    },
+    {
+      "action": "render",
+      "name": "photo-5-mobile",
+      "format": "jpg",
+      "nodeId": "1:757",
+      "source": "7fb165ae79c69583e60257176ee86bdec00cfc1e",
+      "scale": 2,
+      "width": 560,
+      "height": 360,
+      "box": {
+        "w": 280,
+        "h": 180
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x180 FILL"
+      ],
+      "reason": "рендер ноды 1:757 при 2× (native 2.14×)"
+    },
+    {
+      "action": "copy",
+      "name": "photo-4-desktop",
+      "format": "jpg",
+      "source": "d8c1eeb780d4c6de558a2a272dd612470b2069f0",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота"
+    },
+    {
+      "action": "render",
+      "name": "photo-4-tablet",
+      "format": "jpg",
+      "nodeId": "1226:991",
+      "source": "d8c1eeb780d4c6de558a2a272dd612470b2069f0",
+      "scale": 2,
+      "width": 600,
+      "height": 600,
+      "box": {
+        "w": 300,
+        "h": 300
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/tablet 300x300 FILL"
+      ],
+      "reason": "рендер ноды 1226:991 при 2× (native 2.00×)"
+    },
+    {
+      "action": "render",
+      "name": "photo-4-mobile",
+      "format": "jpg",
+      "nodeId": "1:764",
+      "source": "d8c1eeb780d4c6de558a2a272dd612470b2069f0",
+      "scale": 2,
+      "width": 560,
+      "height": 360,
+      "box": {
+        "w": 280,
+        "h": 180
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x180 FILL"
+      ],
+      "reason": "рендер ноды 1:764 при 2× (native 2.14×)"
+    },
+    {
+      "action": "copy",
+      "name": "photo-3-desktop",
+      "format": "jpg",
+      "source": "429204c3252d23b1fa3309b6017fa0d9e6a68736",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота"
+    },
+    {
+      "action": "render",
+      "name": "photo-3-tablet",
+      "format": "jpg",
+      "nodeId": "1226:998",
+      "source": "429204c3252d23b1fa3309b6017fa0d9e6a68736",
+      "scale": 2,
+      "width": 600,
+      "height": 600,
+      "box": {
+        "w": 300,
+        "h": 300
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/tablet 300x300 FILL"
+      ],
+      "reason": "рендер ноды 1226:998 при 2× (native 2.00×)"
+    },
+    {
+      "action": "render",
+      "name": "photo-3-mobile",
+      "format": "jpg",
+      "nodeId": "1:771",
+      "source": "429204c3252d23b1fa3309b6017fa0d9e6a68736",
+      "scale": 2,
+      "width": 560,
+      "height": 360,
+      "box": {
+        "w": 280,
+        "h": 180
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x180 FILL"
+      ],
+      "reason": "рендер ноды 1:771 при 2× (native 2.14×)"
+    },
+    {
+      "action": "copy",
+      "name": "photo-2-desktop",
+      "format": "jpg",
+      "source": "261f102b2f85abf8304de81dfd3c54422397b8ab",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота"
+    },
+    {
+      "action": "render",
+      "name": "photo-2-tablet",
+      "format": "jpg",
+      "nodeId": "1226:1005",
+      "source": "261f102b2f85abf8304de81dfd3c54422397b8ab",
+      "scale": 2,
+      "width": 600,
+      "height": 600,
+      "box": {
+        "w": 300,
+        "h": 300
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/tablet 300x300 FILL"
+      ],
+      "reason": "рендер ноды 1226:1005 при 2× (native 2.00×)"
+    },
+    {
+      "action": "copy",
+      "name": "photo-1-desktop",
+      "format": "jpg",
+      "source": "b3b5da528a8d732aba64fe38ce8975f2c66ab941",
+      "width": 600,
+      "height": 800,
+      "box": {
+        "w": 300,
+        "h": 400
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 300x400 FILL"
+      ],
+      "reason": "исходник ровно 2× слота"
+    },
+    {
+      "action": "render",
+      "name": "photo-1-tablet",
+      "format": "jpg",
+      "nodeId": "1226:1012",
+      "source": "b3b5da528a8d732aba64fe38ce8975f2c66ab941",
+      "scale": 2,
+      "width": 600,
+      "height": 600,
+      "box": {
+        "w": 300,
+        "h": 300
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/tablet 300x300 FILL"
+      ],
+      "reason": "рендер ноды 1226:1012 при 2× (native 2.00×)"
+    },
+    {
+      "action": "copy",
+      "name": "panorama-desktop",
+      "format": "jpg",
+      "source": "d83daeccd0c71343fc1c4afb02b20ed5a9843ec1",
+      "width": 1200,
+      "height": 506,
+      "box": {
+        "w": 1200,
+        "h": 506
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/desktop 1200x506 FILL"
+      ],
+      "reason": "исходник ровно по слоту, копия без перекодирования"
+    },
+    {
+      "action": "render",
+      "name": "panorama-tablet",
+      "format": "jpg",
+      "nodeId": "1226:1025",
+      "source": "d83daeccd0c71343fc1c4afb02b20ed5a9843ec1",
+      "scale": 1,
+      "width": 660,
+      "height": 509,
+      "box": {
+        "w": 660,
+        "h": 509
+      },
+      "fit": "stretch",
+      "slots": [
+        "Catalog/tablet 660x509 STRETCH"
+      ],
+      "reason": "рендер ноды 1226:1025 при 1× (native 0.99×)"
+    },
+    {
+      "action": "render",
+      "name": "panorama-mobile",
+      "format": "jpg",
+      "nodeId": "1:798",
+      "source": "d83daeccd0c71343fc1c4afb02b20ed5a9843ec1",
+      "scale": 2,
+      "width": 640,
+      "height": 274,
+      "box": {
+        "w": 320,
+        "h": 137
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 320x137 FILL"
+      ],
+      "reason": "рендер ноды 1:798 при 2× (native 3.69×)"
+    },
+    {
+      "action": "render",
+      "name": "photo-2-mobile",
+      "format": "jpg",
+      "nodeId": "1:778",
+      "source": "7c50575688356b7e7c9c3d1fa23e3dc3b4b7a846",
+      "scale": 1.07,
+      "width": 300,
+      "height": 193,
+      "box": {
+        "w": 280,
+        "h": 180
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x180 FILL"
+      ],
+      "reason": "рендер ноды 1:778 при 1.07× (native 1.07×)"
+    },
+    {
+      "action": "render",
+      "name": "photo-1-mobile",
+      "format": "jpg",
+      "nodeId": "1:785",
+      "source": "fc8be5aecacc4e985e1332b91d226c6d524c1c9c",
+      "scale": 1.07,
+      "width": 300,
+      "height": 193,
+      "box": {
+        "w": 280,
+        "h": 180
+      },
+      "fit": "cover",
+      "slots": [
+        "Catalog/mobile 280x180 FILL"
+      ],
+      "reason": "рендер ноды 1:785 при 1.07× (native 1.07×)"
+    },
+    {
+      "action": "copy",
+      "name": "back-styleguide",
+      "format": "png",
+      "source": "750e552dd54fe715d294877c2e3ca8db892b052f",
+      "width": 1280,
+      "height": 854,
+      "box": {
+        "w": 1280,
+        "h": 854
+      },
+      "fit": "cover",
+      "slots": [
+        "Styleguide/styleguide 1280x854 FILL",
+        "Styleguide/styleguide 1280x854 FILL"
+      ],
+      "reason": "исходник ровно по слоту, копия без перекодирования"
+    }
+  ]
+}
