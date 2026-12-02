@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("Open Sans Light"),
+    local("OpenSans-Light"),
+    url(./fonts/Open_Sans/static/OpenSans-Light.ttf) format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("Open Sans Regular"),
+    local("OpenSans-Regular"),
+    url(./fonts/Open_Sans/static/OpenSans-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("Open Sans Bold"),
+    local("OpenSans-Bold"),
+    url(./fonts/Open_Sans/static/OpenSans-Bold.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+:root {
+  /* Typography */
+  --font-family: "Open Sans", sans-serif;
+
+  /* Base */
+  --black: #000000;
+  --white: #ffffff;
+
+  --menu-color: rgba(0, 0, 0, 0.3);
+  --color-pink: #d22856; /* accent: icons, controls, timer ring, hit ribbon */
+  --color-dark-blue: #283645; /* dark text/background, logo, menu dark states */
+  --color-grey-200: #f2f2f2; /* section background */
+  --color-grey-300: #efefef; /* quotes */
+  --color-grey-400: #e5e5e5; /* borders, inactive controls */
+  --color-grey-500: #dedede; /* timer outline */
+  --color-green: #3dc644; /* tariff "yes" */
+  --color-orange: #f25b26; /* tariff "no" */
+
+  /* Project aliases (mapped to Figma palette values above) */
+  --main-color: var(--white);
+  --second-main-color: var(--color-grey-200);
+  --basic-blue: var(--color-dark-blue);
+  --brand-color: var(--color-dark-blue);
+  --sub-brand-color: var(--color-dark-blue);
+  --special-orange: var(--color-orange);
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  background: transparent;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  border: unset;
+  background: unset;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  display: block;
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+}
+
+img {
+  display: block;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
