@@ -17,7 +17,9 @@ export const Main = () => {
 
   return (
     <S.MainContainer isMenuOpen={isMenuOpen}>
-      <h1 className="visually-hidden">Pink — приложение для обработки и публикации фотографий</h1>
+      <h1 className="visually-hidden">
+        Pink - приложение для обработки и публикации фотографий
+      </h1>
       <SiteHeader />
       <Hero />
       <Features />

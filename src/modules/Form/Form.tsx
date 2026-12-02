@@ -7,11 +7,13 @@ import { SiteHeader } from "../../components/SiteHeader";
 import * as S from "../Main/Main.styled";
 
 export const Form = () => {
-  const { isMenuOpen, backgroundColor } = usePageShell();
+  const { isMenuOpen } = usePageShell();
 
   return (
-    <S.MainContainer isMenuOpen={isMenuOpen} backgroundColor={backgroundColor}>
-      <h1 className="visually-hidden">Конкурс на самое безбашенное путешествие с Pink</h1>
+    <S.MainContainer isMenuOpen={isMenuOpen}>
+      <h1 className="visually-hidden">
+        Конкурс на самое безбашенное путешествие с Pink
+      </h1>
       <SiteHeader />
       <Hero />
       <ContestForm />
