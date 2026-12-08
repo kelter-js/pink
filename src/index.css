@@ -58,6 +58,7 @@ a {
   --white: #ffffff;
 
   --menu-color: rgba(0, 0, 0, 0.3);
+  --grey: #1d2631;
   --color-pink: #d22856; /* accent: icons, controls, timer ring, hit ribbon */
   --color-dark-blue: #283645; /* dark text/background, logo, menu dark states */
   --color-grey-200: #f2f2f2; /* section background */
