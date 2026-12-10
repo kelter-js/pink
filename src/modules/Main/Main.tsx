@@ -23,6 +23,7 @@ export const Main = () => {
       <SiteHeader />
       <Hero />
       <Features />
+
       <Research />
       <Reviews />
       <Pricing />

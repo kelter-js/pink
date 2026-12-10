@@ -44,7 +44,7 @@ export const Promo = styled("div")`
 
   & .menu-bg-img {
     position: absolute;
-    top: -66px;
+    top: -76px;
     left: 0;
     width: 320px;
     height: 462px;

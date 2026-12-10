@@ -1,8 +1,30 @@
 import styled from "styled-components";
 
 export const MainContainer = styled("section")`
+  position: relative;
   display: flex;
   flex-direction: column;
+  background-color: var(--color-grey-200);
+
+  & .feature-iphone-frame {
+    position: absolute;
+    left: 50%;
+    bottom: -37px;
+    height: 320px;
+    width: 157px;
+    transform: translateX(-50%);
+    z-index: 9;
+  }
+
+  & .feature-iphone-frame-picture {
+    position: absolute;
+    left: 50%;
+    bottom: 0px;
+    height: 245px;
+    width: 136px;
+    transform: translateX(-50%);
+    z-index: 9;
+  }
 `;
 
 export const TitleContainer = styled("div")`
@@ -31,7 +53,7 @@ export const TitleContainer = styled("div")`
 
 export const FeaturesListContainer = styled("div")`
   position: relative;
-  min-height: 752px;
+  min-height: 824px;
   padding: 53px 20px 0px 20px;
   z-index: 9;
 

@@ -31,6 +31,9 @@ export const Features = () => {
           ))}
         </S.FeaturesList>
       </S.FeaturesListContainer>
+
+      <img src="/image/iphone-frame.png" className="feature-iphone-frame" />
+      <img src="/image/screen-3.png" className="feature-iphone-frame-picture" />
     </S.MainContainer>
   );
 };
