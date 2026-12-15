@@ -3,6 +3,7 @@ import { useState } from "react";
 import { REVIEWS } from "./constants";
 import { Typography } from "../common/Typography";
 import * as S from "./Reviews.styled";
+import { Slider } from "../common/Slider";
 
 export const Reviews = () => {
   const [selectedReview, setSelectedReview] = useState(0);
@@ -15,15 +16,11 @@ export const Reviews = () => {
         <S.ReviewsTitle>{currentSlide.title}</S.ReviewsTitle>
         <Typography className="reviews-text">{currentSlide.text}</Typography>
 
-        <S.SliderContainer>
-          {REVIEWS.map((_, index) => (
-            <S.SliderPoint
-              key={index}
-              $isSelected={selectedReview === index}
-              onClick={() => setSelectedReview(index)}
-            />
-          ))}
-        </S.SliderContainer>
+        <Slider
+          items={REVIEWS}
+          selectedItem={selectedReview}
+          onClick={setSelectedReview}
+        />
       </S.ReviewsWrapper>
     </S.ReviewsContainer>
   );
