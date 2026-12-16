@@ -8,6 +8,7 @@ import { Research } from "../../components/Research";
 import { Reviews } from "../../components/Reviews";
 import { SiteFooter } from "../../components/SiteFooter";
 import { SiteHeader } from "../../components/SiteHeader";
+import { Location } from "../../components/Location";
 
 import * as S from "./Main.styled";
 
@@ -28,6 +29,7 @@ export const Main = () => {
       <Reviews />
       <Pricing />
       <Contacts />
+      <Location />
       <SiteFooter />
     </S.MainContainer>
   );

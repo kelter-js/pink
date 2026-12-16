@@ -6,8 +6,9 @@ export const Container = styled("section")`
   align-items: center;
   padding-top: 83px;
   padding-bottom: 52px;
-  height: 460px;
+  height: 459px;
   z-index: 51;
+  border-bottom: 1px solid var(--color-grey-400);
 
   & .background-pattern-pricing {
     position: absolute;
@@ -30,6 +31,8 @@ export const TariffContainer = styled("div").withConfig({
   margin-left: ${({ selectedTariffIndex }) =>
     `-${DEFAULT_TARIF_WIDTH_SHIFT * selectedTariffIndex}px`};
   margin-bottom: 48px;
+  overflow: hidden;
+  transition: margin 0.3s ease-out;
 
   & .tariff-slider {
     position: relative;
